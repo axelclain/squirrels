@@ -1,0 +1,25 @@
+---
+title: "get_info"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{get_info}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+```{r setup}
+library(squirrels)
+```
+
+
+```{r}
+get_df_nrows(df = iris)
+get_df_nrows(df = mtcars)
+```
