@@ -1,20 +1,23 @@
 Package: squirrels
 Title: Analyser les données sur les ecureuils
-Version: 0.0.0.9000
+Version: 0.0.1
 Authors@R: 
     person("Axel", "CLAIN", , "axel.clain@atih.sante.fr", role = c("aut", "cre"))
 Description: Ce package analyse les données sur les ecureuils de Central
     Park.
 License: MIT + file LICENSE
+URL: https://github.com/axelclain/squirrels
+BugReports: https://github.com/axelclain/squirrels/issues
 Imports: 
-    glue
+    glue,
+    stringr
 Suggests: 
     knitr,
-    rmarkdown
+    rmarkdown,
+    testthat (>= 3.0.0)
 VignetteBuilder: 
     knitr
+Config/testthat/edition: 3
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3
-URL: https://github.com/axelclain/squirrels
-BugReports: https://github.com/axelclain/squirrels/issues

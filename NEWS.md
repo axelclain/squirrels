@@ -1,3 +1,3 @@
-# squirrels (development version)
+# squirrels 0.0.1
 
 * Initial CRAN submission.
