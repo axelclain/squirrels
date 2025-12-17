@@ -5,7 +5,7 @@
 #' @return A list with 3 elements (df_valid_data, df_invalid_data, df_missing_data) based on their integrity (color and coordinates)
 #' @export
 #'
-#' @examples
+#'
 filter_squirrels_data_based_on_integrity <- function(df_squirrels) {
   # Check if the required columns are present
   columns_are_present <- check_presence_of_required_columns(df_squirrels)
