@@ -26,6 +26,7 @@ rstudioapi::restartSession("rm(list = ls())")
 ```{r}
 usethis::use_vignette("get_info")
 usethis::use_vignette("check_data")
+usethis::use_vignette("exemple_vignette_squirrels")
 ```
 
 ```{r}
@@ -40,6 +41,7 @@ usethis::use_test("check_plus_in_primary_fur_color")
 
 usethis::use_test("check_presence_of_required_columns")
 usethis::use_test("save_as_csv")
+usethis::use_test("analysis_data_squirrels")
 ```
 
 
