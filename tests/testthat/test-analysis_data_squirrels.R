@@ -1,8 +1,6 @@
 test_that("cas d'usage de la fonction filter_squirrels_data_based_on_integrity", {
-  df <- readxl::read_xlsx(path = file.path(
-    "inst",
-    "nyc_squirrels_client_file_to_be_used_as_reference.xlsx"
-  ))
+  df <- readxl::read_xlsx(path = system.file("nyc_squirrels_client_file_to_be_used_as_reference.xlsx",
+                                             package = "squirrels"))
 
   lst <- filter_squirrels_data_based_on_integrity(df_squirrels = df)
 
